@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../wwwroot/css/cld-otk.css"],
+  "sourcesContent": [".cld-main {\n    /*DT*/\n    width: 230px; /*DT*/\n    background-color: #136;\n    border-width: 1px 2px;\n    border-style: solid;\n    border-color: #8be #9cf #9cf #8be;\n    font: 12px / 13px Verdana, sans-serif;\n}\n    .cld-main a {\n        color: #e8e8e8; /*DT*/\n    }\n\n\n\n/*DT*/\n.cld-number.dict {\n    background: none;\n    border: 1px solid #fff;\n    color: #ddd;\n}\n    .cld-number.dict:hover {\n        cursor: pointer;\n    }\n\n.cld-number.poemOutDict {\n    background: #406092;\n}\n\n.cld-number.poemDay {\n    background: #406092;\n}\n\n.cld-number.title {\n    background-color: blue;\n}\n"],
+  "mappings": "AAAA,CAAC,SAEG,MAAO,MACP,iBAAkB,KAClB,aAAc,IAAI,IAClB,aAAc,MACd,aAAc,KAAK,KAAK,KAAK,KAC7B,KAAM,IAAK,CAAE,KAAK,OAAO,CAAE,UAC/B,CACI,CATH,SASa,EACN,MAAO,OACX,CAKJ,CAAC,UAAU,CAAC,KACR,WAAY,KACZ,OAAQ,IAAI,MAAM,KAClB,MAAO,IACX,CACI,CALH,UAKc,CALH,IAKQ,OACZ,OAAQ,OACZ,CAEJ,CATC,UASU,CAAC,YAIZ,CAbC,UAaU,CAAC,QAHR,WAAY,OAChB,CAMA,CAjBC,UAiBU,CAAC,MACR,iBAAkB,IACtB",
+  "names": []
+}
