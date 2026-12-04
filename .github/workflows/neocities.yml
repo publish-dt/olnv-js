@@ -1,8 +1,12 @@
 name: Deploy to Neocities
 
 on:
+  # Runs on pushes targeting the default branch
   push:
-    branches: [main]   # или master — как называется ваша ветка
+    branches: ["main"]
+    # Optionally configure to run only for specific files. For example:
+    paths:
+      - "dist/**"
 
 concurrency:
   group: deploy-to-neocities
