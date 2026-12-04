@@ -1,0 +1,30 @@
+name: Deploy to Neocities
+
+on:
+  push:
+    branches: [main]   # или master — как называется ваша ветка
+
+concurrency:
+  group: deploy-to-neocities
+  cancel-in-progress: true   # не пускает два деплоя одновременно
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Если dist соберается из исходников — раскомментируйте:
+      # - uses: actions/setup-node@v4
+      #   with:
+      #     node-version: lts/*
+      # - run: npm ci
+      # - run: npm run build
+
+      - name: Deploy to Neocities
+        uses: bcomnes/deploy-to-neocities@v3
+        with:
+          api_token: ${{ secrets.NEOCITIES_API_TOKEN }}
+          dist_dir: dist
+          cleanup: false            # true — удалять на Neocities файлы, которых нет в dist
+          preview_before_deploy: true
